@@ -12,6 +12,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo "Building project on branch: ${env.BRANCH_NAME}"
+echo 'This is development branch pipeline'
             }
         }
 
